@@ -205,6 +205,9 @@ Capture and display `error.message` from Supabase JS operations in user-friendly
 ### Server-Side Errors
 Return structured JSON errors from Go handlers with clear `message` fields and appropriate status codes (e.g., 400 for bad requests, 401 for unauthorized). Log errors server-side with context (timestamp, user ID, endpoint) for monitoring and auditing without leaking sensitive data.
 
+### Verifying JWT tokens
+https://supabase.com/docs/guides/auth/jwts
+
 ---
 ## Conclusion
 By following this comprehensive guide, you can implement a production-ready authentication flow leveraging Supabase Auth, spanning email/password and multiple OAuth providers, integrated with a Golang backend and a cross-platform React Native frontend. The provided configuration steps, code examples, security best practices, and patterns for session management, protected routes, and error handling deliver a scalable, secure, and maintainable authentication architecture.

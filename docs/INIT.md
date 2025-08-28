@@ -65,5 +65,12 @@
 ### MVP features
 1. Create a boundary between the teacher and parents by giving teachers a new phone number based on their region (supplied by telnyx)
 2. Create an AI assistant to help offload common parent queries and off-hours assistance
+    2a. AI can answer parent queries on behalf of the teacher
+    2b. AI can answer parent calls on behalf of the teacher
+    2c. AI can answer student queries on behalf of the teacher
+    2d. AI can answer student calls on behalf of the teacher
+    2e. Teachers can choose to toggle on/off AI assistant
+    2f. Teachers can review AI responses
+    2g. AI can redirect parents/students to the teacher if unable to resolve query
 3. Allow teacher to upload documents for AI assistant to reference
 
